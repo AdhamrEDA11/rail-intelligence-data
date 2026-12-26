@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-12-26T06:53:16+00:00",
+  "generated_by": "rail-intelligence-rebuild",
+  "source": {
+    "repository": "https://github.com/Youseff-Elgabry/UK_Train_Rides_Project",
+    "commit": "ac1c158e78626ee72177e263dd7760b44ba16ed3"
+  },
+  "run": {
+    "github_run_id": "51911699093",
+    "github_run_url": "https://github.com/AdhamrEDA11/uk-rail-intelligence-analytics/actions/runs/51911699093",
+    "commit": "1bf4457b363e2869dc15d8e7b025ad29ef98ea4a"
+  },
+  "tables": {
+    "fact_journey": {
+      "rows": 31653,
+      "bytes": 4994572,
+      "sha256": "a3a46deb03a9198b66ec71573b07a2ae64db5ec1b5209f6d6d076bbfd647c4f3"
+    },
+    "dim_station": {
+      "rows": 31,
+      "bytes": 1466,
+      "sha256": "1c82ee168cacadf946c56018d5c8dab8eb9cb5fc6ad4d6c27b2d91ae845d4b5e"
+    },
+    "dim_date": {
+      "rows": 145,
+      "bytes": 3836,
+      "sha256": "7e0bbfa00211b9ac7216b7ce849e0dce2d81339bc5a011e5920214470db1cff2"
+    },
+    "fact_weather_daily": {
+      "rows": 3751,
+      "bytes": 97789,
+      "sha256": "15013383fc4b961a9f3474ce2c7cc00acc1b89d0d38b7edfbec3d135b58000c8"
+    },
+    "station_nearby_places": {
+      "rows": 703,
+      "bytes": 129757,
+      "sha256": "977b7255a099a3c4318b571c04dc33bd84756b7a47d875b1147a02e6c3a4452a"
+    },
+    "ml_may_summary": {
+      "rows": 3,
+      "bytes": 160,
+      "sha256": "92b8eaa21137abcf1b119243f9ddf87292e5a3780676a1c29702e751b7890e10"
+    },
+    "ml_class_demand": {
+      "rows": 2,
+      "bytes": 201,
+      "sha256": "47f450eeb8a00624b7b86684696ff7525834795b58c4af8ed4a66f65c65a1c59"
+    },
+    "ml_model_comparison": {
+      "rows": 35,
+      "bytes": 2158,
+      "sha256": "0b177965d0aa95e57007c6af2db819160e1d0da1a375cf96deb3abe299ba54a5"
+    },
+    "ml_monthly_totals": {
+      "rows": 5,
+      "bytes": 242,
+      "sha256": "289bc654f0ad2fa084ea4bea498a0ec8cd3b783866c90a9e1a0fe921b5cc693a"
+    },
+    "ml_daily_actual_and_forecast": {
+      "rows": 152,
+      "bytes": 8796,
+      "sha256": "b5ad02d9c79adf963b11ae4ba1de4099f6ad7956224c315b39eefb1fd160a305"
+    }
+  },
+  "totals": {
+    "journeys": 31653,
+    "revenue": 741921.0,
+    "affected_journeys": 4172,
+    "date_range": {
+      "min": "2023-12-08",
+      "max": "2024-04-30",
+      "days": 145
+    }
+  },
+  "note": "Data tables published by the scheduled pipeline. The Power BI report reads these files by URL; refresh it to pick up a new run."
+}
